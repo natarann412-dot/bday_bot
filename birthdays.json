@@ -1,0 +1,19 @@
+[
+    { "name": "Бурят",  "month": 1,  "day": 6 },
+    { "name": "Старик", "month": 1,  "day": 27 },
+  
+    { "name": "Сэм",    "month": 2,  "day": 4 },
+    { "name": "Нолик",  "month": 2,  "day": 19 },
+  
+    { "name": "Марк",   "month": 5,  "day": 28 },
+  
+    { "name": "Ваня",   "month": 6,  "day": 4 },
+    { "name": "Федя",   "month": 6,  "day": 10 },
+    { "name": "Егор",   "month": 6,  "day": 13 },
+  
+    { "name": "Костя",  "month": 7,  "day": 3 },
+  
+    { "name": "Володя","month": 11, "day": 15 },
+    { "name": "Арсен", "month": 12, "day": 26 }
+  ]
+  
